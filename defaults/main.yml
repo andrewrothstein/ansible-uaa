@@ -1,7 +1,9 @@
 ---
 # defaults file for uaa
-uaa_ver: 0.15.0
+uaa_ver: 0.25.0
 uaa_arch_map:
+  aarch64: arm64
+  arm64: arm64
   x86_64: amd64
 uaa_install_dir: /usr/local/bin
 uaa_mirror: https://github.com/cloudfoundry-incubator/uaa-cli/releases/download
@@ -48,3 +50,127 @@ uaa_checksums:
     linux-amd64: sha256:1a82ac561f4d3ba2d5f4e9da72fd840c192ac7a19cd3aea72a726a05e20d4f8d
     # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/0.15.0/uaa-windows-amd64-0.15.0.exe
     windows-amd64: sha256:a2d9a64b7013bf2e7b0bad0f022d89fa7ef298d77272ae03f8644fa9f085b05b
+  '0.16.0':
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/0.16.0/uaa-darwin-amd64-0.16.0
+    darwin-amd64: sha256:5efae49cc8f66829e4daaec71e931700d8a2fe5fab85c265286787b616a7e9a5
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/0.16.0/uaa-darwin-arm64-0.16.0
+    darwin-arm64: sha256:e4d5793fa0baec7483e38bae1cf906d496f9610a11080705213916b42089be09
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/0.16.0/uaa-linux-amd64-0.16.0
+    linux-amd64: sha256:86e0445fef28a277e7b5e445ca12b8de7c7f46c92e7fc6cafa2f37f290ab593d
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/0.16.0/uaa-windows-amd64-0.16.0.exe
+    windows-amd64: sha256:c36bc3847ce25439199538b27d210d708c94fc2016d7449bb1333094ff1dc474
+  '0.17.0':
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/0.17.0/uaa-darwin-amd64-0.17.0
+    darwin-amd64: sha256:0d3303bea01ab033199b1da1f6ac223f10c0bb370a1b1cec25362ef4468e52e5
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/0.17.0/uaa-darwin-arm64-0.17.0
+    darwin-arm64: sha256:79099aa3ad4369202e318d50f49a9282b2f0b4c2b8bbfb45e323a65a3c52bfef
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/0.17.0/uaa-linux-amd64-0.17.0
+    linux-amd64: sha256:27127fb3604d26e1c17fe8a62b08e6e0c33d4b67a35f12c8c20b6cb7e604a70f
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/0.17.0/uaa-windows-amd64-0.17.0.exe
+    windows-amd64: sha256:d3fc30c3540c71e794205aabf85e74528585dba5be88c730f8cfb0c5c539c6ba
+  '0.18.0':
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/0.18.0/uaa-darwin-amd64-0.18.0
+    darwin-amd64: sha256:c0d2f3727ff02f60570dbd7c7b83caac3d09904ae0a507eb2f50c3622c515504
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/0.18.0/uaa-darwin-arm64-0.18.0
+    darwin-arm64: sha256:13eb7a68b2536dd77285d7999d132cf3ef1163e3a91b8006ac2d7f0c8038263d
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/0.18.0/uaa-linux-amd64-0.18.0
+    linux-amd64: sha256:e616f8a9e98d0be3fd2c3ce74ec4f1460a58914c5969e861f01f9f9b773f8be5
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/0.18.0/uaa-windows-amd64-0.18.0.exe
+    windows-amd64: sha256:2c007b77d72b01d42bab86509e7e84d01f220b2c8450056213a4addb8fcc016a
+  '0.19.0':
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/0.19.0/uaa-darwin-amd64-0.19.0
+    darwin-amd64: sha256:32b08e996143953f2a8625825a74a4f512eae0270f56026d13018855294df821
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/0.19.0/uaa-darwin-arm64-0.19.0
+    darwin-arm64: sha256:bfc1f3423f9790786be37928b69f0ff9a13a1deee7ffbf4db17390c9db5efddb
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/0.19.0/uaa-linux-amd64-0.19.0
+    linux-amd64: sha256:7381d56ecac6ae69097e01dce70232301a2a3ed782d22aa94913a61f07cec61c
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/0.19.0/uaa-windows-amd64-0.19.0.exe
+    windows-amd64: sha256:838ca35148716dae6b44e7aeb5c6be762682460986659cec094523c18cf2d623
+  '0.20.0':
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.20.0/uaa-darwin-amd64-0.20.0
+    darwin-amd64: sha256:475fb6f33956f22322e1ce4ae6262596e38d63df2f7b8ec3d3d1127f0ae2f0ba
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.20.0/uaa-darwin-arm64-0.20.0
+    darwin-arm64: sha256:6e77e3d3616aeeccb3f2c02ad28585ba01769599e532a74c65bc924dbe80ba2c
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.20.0/uaa-linux-amd64-0.20.0
+    linux-amd64: sha256:39d793347ca8d600c3aab3122faa0d4ee4bf5d56f7cfd1a8b1838d816a4cdcef
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.20.0/uaa-linux-arm64-0.20.0
+    linux-arm64: sha256:07101575c2b7b98fa7f0a849acad6a5fe613886106463c710bb44bafe98947ee
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.20.0/uaa-windows-amd64-0.20.0.exe
+    windows-amd64: sha256:f568c4953a4cb5a009fa408e8e52de0cd322460925b2e707741c56a7ed5fcc49
+  '0.20.1':
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.20.1/uaa-darwin-amd64-0.20.1
+    darwin-amd64: sha256:5b2a7a757eec270fcc148268612207f816db253b45ffd4e7098f2409313e5971
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.20.1/uaa-darwin-arm64-0.20.1
+    darwin-arm64: sha256:442efe9f1f9f8a85d1a78f026331fa1113314458307582a88c3ad208737b82c7
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.20.1/uaa-linux-amd64-0.20.1
+    linux-amd64: sha256:15e0c8e2b2b02f72d3d520698a2eedf1cc2b9886a55eb96477a69a159a10b853
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.20.1/uaa-linux-arm64-0.20.1
+    linux-arm64: sha256:91579760d1fa8df71f8a1c8c047a5f6035853b0c1737f63a425dda658e0bbc67
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.20.1/uaa-windows-amd64-0.20.1.exe
+    windows-amd64: sha256:72492df45ce49342b494d07e6bee44c2a42c65ffd08f0e0a8fda1badf1a501cf
+  '0.20.2':
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.20.2/uaa-darwin-amd64-0.20.2
+    darwin-amd64: sha256:9b16a17878334782e06efcd99765670c58695a59977077bb797ec4cd0bda8f87
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.20.2/uaa-darwin-arm64-0.20.2
+    darwin-arm64: sha256:c01258f53442b7893e7cd691f1e30d98244439850dfcf5e2830f0289af12355a
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.20.2/uaa-linux-amd64-0.20.2
+    linux-amd64: sha256:789684f91dbbc19ea3e1d450884bb0733c82d5857323d51d3e51a871b69750c5
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.20.2/uaa-linux-arm64-0.20.2
+    linux-arm64: sha256:b5362818e400fc2eec8c11e03ccda587f675dce4b97588faf93f54080c29cf96
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.20.2/uaa-windows-amd64-0.20.2.exe
+    windows-amd64: sha256:9aba4c6dc0b15194740a7b85ce25008ac1253aa27102fc3729c23d16a1e6fb71
+  '0.21.0':
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.21.0/uaa-darwin-amd64-0.21.0
+    darwin-amd64: sha256:7419ff82a375d5a0ef944220b6d86fed1314efe5e730f87053a92c80b48386b7
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.21.0/uaa-darwin-arm64-0.21.0
+    darwin-arm64: sha256:36146ecf705d41ac91344df3bb9f2b1a26c65d77001addd2aa057bf024e4ac5c
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.21.0/uaa-linux-amd64-0.21.0
+    linux-amd64: sha256:1df299f330194ff75c271b445251be63fba1a1ed87b3542861675b1c20fd2f24
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.21.0/uaa-linux-arm64-0.21.0
+    linux-arm64: sha256:a8baff9ced85dc7e3b2a750135424235b18e9287022b8fc7e79fea292ec7717c
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.21.0/uaa-windows-amd64-0.21.0.exe
+    windows-amd64: sha256:b4af0ded01b61445022245d37c50c0da0d9e31a940ea1ad64bbe022c078106c1
+  '0.22.0':
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.22.0/uaa-darwin-amd64-0.22.0
+    darwin-amd64: sha256:33eae67fe192f6409ef270bca7720e5987636e0941b9f3f72f813d44cf514bc9
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.22.0/uaa-darwin-arm64-0.22.0
+    darwin-arm64: sha256:c24c9e6e0913dccf3855ed0c369c48697faf165568ae423cf8ab9eea6406c03f
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.22.0/uaa-linux-amd64-0.22.0
+    linux-amd64: sha256:a8c6865a963a85159499a441c670e7c1029e0e114fa07f29eba2360a907272c7
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.22.0/uaa-linux-arm64-0.22.0
+    linux-arm64: sha256:87f3cba48c2346bdb9f37f4ed64d31548c122e67c55a9bebfb3bd202cd226667
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.22.0/uaa-windows-amd64-0.22.0.exe
+    windows-amd64: sha256:ef84965aad0fce9dc27d58d26939ccace133788bfb60f5595b17d05dbaf52c7c
+  '0.23.0':
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.23.0/uaa-darwin-amd64-0.23.0
+    darwin-amd64: sha256:ed77f7e70854c5fa4f869c855adb86f5f16a852238de768e0d611633b1835993
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.23.0/uaa-darwin-arm64-0.23.0
+    darwin-arm64: sha256:e8d92f58d829f232cde4616b85edb481838446d7019b7204925c2c4bf8a2ff60
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.23.0/uaa-linux-amd64-0.23.0
+    linux-amd64: sha256:231ce8268ecdd7629da6d7d11caf9da7e7cb97927214cbbf3a6e437e84cb2470
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.23.0/uaa-linux-arm64-0.23.0
+    linux-arm64: sha256:e3a380ba4d0b76a1bf8ee825f08731a8f77b7fa072f3ba7367483785a0dd4990
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.23.0/uaa-windows-amd64-0.23.0.exe
+    windows-amd64: sha256:ede5ba538989f73f149087a7656296c9ee938a31a3e20b5de0aa4efc3c5faf61
+  '0.24.0':
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.24.0/uaa-darwin-amd64-0.24.0
+    darwin-amd64: sha256:86b5591eb9c9b91afb5a89bf837c4ca33666cecc7b985d4d4a570fa30c62a55f
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.24.0/uaa-darwin-arm64-0.24.0
+    darwin-arm64: sha256:ca3162b7a044eb91e2258de55044e8dd87e17f14069b2d5d3e0f590f23874c85
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.24.0/uaa-linux-amd64-0.24.0
+    linux-amd64: sha256:a37da2e092ad9337888eafa960c3afe22474386cc6fc540eebbe25ffcb902d64
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.24.0/uaa-linux-arm64-0.24.0
+    linux-arm64: sha256:adceb2af869fd7ba142443f63a5d8dbd9dd87ec8586a0319e133f25d5dae2f0b
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.24.0/uaa-windows-amd64-0.24.0.exe
+    windows-amd64: sha256:13d544258f880a771cb480a375741a980ee3193e046a685c6c3e51081f9be573
+  '0.25.0':
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.25.0/uaa-darwin-amd64-0.25.0
+    darwin-amd64: sha256:9a5c5274e8cf4c98db6101766cd4ac10017c1bfb636286c7d8bad1ed37e1e5ad
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.25.0/uaa-darwin-arm64-0.25.0
+    darwin-arm64: sha256:91ba96bab8e9a94c631b5a2ab5ba25119fe1b8e9383a5994a7ce67573a98c3bb
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.25.0/uaa-linux-amd64-0.25.0
+    linux-amd64: sha256:57dd773d59d3de41ce416aca353a607e41b965d79c89271ff4ed4f1bc72bd160
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.25.0/uaa-linux-arm64-0.25.0
+    linux-arm64: sha256:ef37609d74a2acd05e71af2d71b977c548cfdf8710a3ff519098cbebdc51fd16
+    # https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v0.25.0/uaa-windows-amd64-0.25.0.exe
+    windows-amd64: sha256:992b0bade84549c2d2f97fc18df8f60391a689bcffdd02f10b7ed4c5311770be

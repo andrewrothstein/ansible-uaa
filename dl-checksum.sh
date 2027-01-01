@@ -11,7 +11,8 @@ dl()
     local dot_exe=$4
     local platform="${os}-${arch}"
     local file=uaa-${platform}-${ver}${dot_exe}
-    local url=$MIRROR/${ver}/$file
+    # release tags start with v from 0.20.0 on
+    local url=$MIRROR/v${ver}/$file
     local lfile=$DIR/$file
 
     if [ ! -e $lfile ];
@@ -27,8 +28,10 @@ dl_ver() {
     local ver=$1
     printf "  '%s':\n" $ver
     dl $ver darwin amd64
+    dl $ver darwin arm64
     dl $ver linux amd64
+    dl $ver linux arm64
     dl $ver windows amd64 .exe
 }
 
-dl_ver ${1:-0.15.0}
+dl_ver ${1:-0.25.0}

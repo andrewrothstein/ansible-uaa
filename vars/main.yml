@@ -1,10 +1,12 @@
 ---
 # vars file for uaa
-uaa_os: '{{ ansible_system | lower }}'
-uaa_arch: '{{ uaa_arch_map[ansible_architecture] }}'
+uaa_os: '{{ ansible_facts["system"] | lower }}'
+uaa_arch: '{{ uaa_arch_map[ansible_facts["architecture"]] }}'
 uaa_platform: '{{ uaa_os }}-{{ uaa_arch }}'
 uaa_exe: uaa-{{ uaa_platform }}-{{ uaa_ver }}{{ uaa_dotexe | default("") }}
-uaa_url: '{{ uaa_mirror }}/{{ uaa_ver }}/{{ uaa_exe }}'
+# release tags start with v from 0.20.0 on
+uaa_tag: '{{ "v" if uaa_ver is version("0.20.0", ">=") else "" }}{{ uaa_ver }}'
+uaa_url: '{{ uaa_mirror }}/{{ uaa_tag }}/{{ uaa_exe }}'
 uaa_checksum: '{{ uaa_checksums[uaa_ver][uaa_platform] }}'
 uaa_installed_exe: '{{ uaa_install_dir }}/{{ uaa_exe }}'
 uaa_installed_link: '{{ uaa_install_dir }}/uaa'
